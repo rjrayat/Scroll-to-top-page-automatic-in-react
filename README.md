@@ -1,4 +1,4 @@
-# Scroll-to-top-page-automatic-in-react
+# Scroll to the top page automatically in React
 ```
 import { useEffect } from "react";
 import { useLocation } from "react-router";
